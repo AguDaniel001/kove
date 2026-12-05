@@ -23,10 +23,11 @@ export const API_TIMEOUT_MS = readNumber(env.VITE_API_TIMEOUT_MS, 15000);
 /**
  * When true, the app routes requests through the MSW mock API.
  *
- * Defaults to `true` in `vite dev` (there is no backend yet) and `false` in
- * production. Set `VITE_USE_MOCKS=false` to point dev at a real backend.
+ * This demo ships without a real backend, so mocks default to ON everywhere
+ * (including production/Vercel). Set `VITE_USE_MOCKS=false` to talk to a real
+ * backend at `VITE_API_URL` instead.
  */
-export const USE_MOCKS = readBoolean(env.VITE_USE_MOCKS, import.meta.env.DEV);
+export const USE_MOCKS = readBoolean(env.VITE_USE_MOCKS, true);
 
 /**
  * Temporary feature switches.
