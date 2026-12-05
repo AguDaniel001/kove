@@ -20,8 +20,8 @@ export function useLoginFlow({ onLoginSuccess }: UseLoginFlowOptions) {
     useState<LoginMethod>("email_password");
   const [countryCode, setCountryCode] = useState("+234");
   const [phoneNumber, setPhoneNumber] = useState("8031234567");
-  const [email, setEmail] = useState("tayo@kove.network");
-  const [password, setPassword] = useState("password123");
+  const [email, setEmail] = useState("creator@kove.test");
+  const [password, setPassword] = useState("password");
 
   const [step, setStep] = useState<LoginStep>("input");
   const [generatedOtp, setGeneratedOtp] = useState("");
