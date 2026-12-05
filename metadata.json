@@ -1,0 +1,6 @@
+{
+  "name": "KOVE — Digital Product Affiliate Network",
+  "description": "A premium, minimalist digital-product affiliate network connecting creators with top affiliates to scale sales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
