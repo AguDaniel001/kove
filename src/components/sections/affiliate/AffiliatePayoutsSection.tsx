@@ -97,31 +97,32 @@ export function AffiliatePayoutsSection({
                 </tr>
               ) : (
                 payoutHistory.map((item) => (
-                <tr
-                  key={item.id}
-                  className="hover:bg-neutral-50/60 transition-colors"
-                >
-                  <td className="px-6 py-4 font-sans text-text-tertiary">
-                    {item.date}
-                  </td>
-                  <td className="px-6 py-4 font-sans text-neutral-700">
-                    {item.bank}
-                  </td>
-                  <td className="px-6 py-4 text-right font-bold text-emerald-700">
-                    ₦{item.net.toLocaleString()}
-                  </td>
-                  <td className="px-6 py-4 font-sans">
-                    <span className="inline-flex items-center gap-1 text-[11px] text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-md font-semibold">
-                      <DaIcon
-                        name="check-circle"
-                        size={12}
-                        className="text-emerald-600"
-                      />
-                      <span>{item.status}</span>
-                    </span>
-                  </td>
-                </tr>
-              ))}
+                  <tr
+                    key={item.id}
+                    className="hover:bg-neutral-50/60 transition-colors"
+                  >
+                    <td className="px-6 py-4 font-sans text-text-tertiary">
+                      {item.date}
+                    </td>
+                    <td className="px-6 py-4 font-sans text-neutral-700">
+                      {item.bank}
+                    </td>
+                    <td className="px-6 py-4 text-right font-bold text-emerald-700">
+                      ₦{item.net.toLocaleString()}
+                    </td>
+                    <td className="px-6 py-4 font-sans">
+                      <span className="inline-flex items-center gap-1 text-[11px] text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-md font-semibold">
+                        <DaIcon
+                          name="check-circle"
+                          size={12}
+                          className="text-emerald-600"
+                        />
+                        <span>{item.status}</span>
+                      </span>
+                    </td>
+                  </tr>
+                ))
+              )}
             </tbody>
           </table>
         </div>
